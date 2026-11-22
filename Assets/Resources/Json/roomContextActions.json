@@ -1,14 +1,3 @@
 {
-  "dictionary": [
-    {
-      "locationCode": "AirshipDeck_r",
-      "keylist": ["jump off ship", "jump into abyss", "jump into superdeep", "jump over rail", "jump over railing", "suicide", "kill self"],
-      "value": "Today is not a good day to die."
-    },
-    {
-      "locationCode": "AirshipDeck_r",
-      "keylist": ["get arms", "retrieve arms", "quickly retrieve arms from drawer", "quickly retrieve arms"],
-      "value": "Listen here shitlord..."
-    }
-  ]
+  "dictionary": []
 }

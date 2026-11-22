@@ -2,11 +2,8 @@ public enum LocationCode
 {
     None,
 
-    Abyss_a,
+    LivingRoom_r,
+    Bedroom_r,
+    Bathroom_r
 
-    StartingCamp_r,
-    AbyssEntrance_r,
-
-    AirshipDeck_r,
-    AirshipCabin_r,
 }

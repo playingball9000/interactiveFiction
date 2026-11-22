@@ -59,4 +59,9 @@ public class MaryHearth : ComplexNPC, ITickleable
     {
         return false;
     }
+
+    public bool GetTickleReaction(string part, TickleToolBase tool = null)
+    {
+        throw new System.NotImplementedException();
+    }
 }

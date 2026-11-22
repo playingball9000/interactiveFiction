@@ -8,44 +8,18 @@ public class GameInitializer : MonoBehaviour
     //Setup for the game here
     void Awake()
     {
-        SetupCards.initialize();
-        CardUtil.InitialUnlockCards();
-        AreaRegistry.Initialize(); // Run after setup cards
-
         RoomLoader.LoadRooms();
         RoomLoader.LoadRoomContextActions();
 
         RoomIncidentLoader.LoadFlavor();
 
-        TimerManager.Instance.CreateTimer(TimerCode.Test, 1f, () =>
-        {
-            Debug.Log("💥 Boom!");
-        });
-
-        Room startingCamp = new RoomBuilder("Starting Camp", LocationCode.StartingCamp_r)
-            .WithDescription(@"A few weather-beaten tents cluster together on a narrow plateau overlooking the chasm. Crates of supplies litter the ground. The air is thick with the scent of damp earth, and greenery. Nearby, a small bonfire crackles weakly, fighting back the creeping cold.")
-            .WithExit(ExitDirection.South, LocationCode.AbyssEntrance_r)
-            .Build();
-
-
-        Room abyssEntrance = new RoomBuilder("Abyss Entrance", LocationCode.AbyssEntrance_r)
-            .WithDescription(@"Here, the ground falls away into a vast, gaping darkness. Jagged rock walls curve inward, forming what looks like an enormous throat. Peering down, you catch glimpses of the first layer: lush, tangled vegetation clings to sheer walls.")
-            .WithExit(ExitDirection.North, LocationCode.StartingCamp_r)
-            .WithExit(ExitDirection.Enter, LocationCode.Abyss_a)
-            .Build()
-            .AddScenery("darkness", "A thick haze blocks your view beyond a few hundred meters.")
-            .AddScenery("walls", "rock", "Dangerous looking.")
-            .AddScenery("layer", "first", "The very start of every adventure.")
-            .AddScenery("vegetation", "Lush and green");
-
-
-        Player player = PlayerFactory.CreateNew("", LocationCode.AirshipDeck_r);
+        Player player = PlayerFactory.CreateNew("", LocationCode.LivingRoom_r);
 
         ComplexNPC npcMary = new MaryHearth
         {
         };
 
-        RoomRegistry.GetRoom(LocationCode.AirshipCabin_r).AddNPC(npcMary);
+        // RoomRegistry.GetRoom(LocationCode.AirshipCabin_r).AddNPC(npcMary);
 
         IItem itemBottle = ItemFactory.CreateItem(
             "bottle",
@@ -70,38 +44,6 @@ public class GameInitializer : MonoBehaviour
             displayName = "bag"
         };
 
-        startingCamp.AddItem(bag);
-
-        player.relationships.Add(npcMary.internalCode, new Relationship { points = 0 });
-
-        IWearable gasMask = new WearableBase()
-        {
-            displayName = "mask",
-            adjective = "gas",
-            internalCode = "wearable_gas_mask",
-            description = "Your trusty gas mask, protects you from all kinds of gas. The filter is one you stole from the UN.",
-            layer = ClothingLayer.Outer,
-            slotsTaken = new() { EquipmentSlot.Face },
-            attributes = new() {
-                new Attribute() {
-                    displayName = "Gas Immunity",
-                    internalCode = "ability_gas_immunity",
-                    type = AttributeType.Ability,
-                }
-            }
-        };
-
-        player.AddToInventory(gasMask);
-        IItem masterKey = new KeyBase
-        {
-            displayName = "key",
-            adjective = "master",
-            unlocks = "door_room_102",
-            internalCode = "item_master_key",
-            description = "A key to all doors.",
-        };
-
-        // player.AddToInventory(masterKey);
 
         RoomBuilder.FinalizeRooms();
 

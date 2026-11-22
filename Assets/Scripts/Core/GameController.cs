@@ -140,7 +140,7 @@ public class GameController : MonoBehaviour
     public void ResetPlayerOnDeath()
     {
         Debug.Log("Player Reset on Death");
-        PlayerContext.Get.currentLocation = RoomRegistry.GetRoom(LocationCode.StartingCamp_r);
+        PlayerContext.Get.currentLocation = RoomRegistry.GetRoom(LocationCode.LivingRoom_r);
         // Always call the delegate to do all the related stuff
         invokeShowMainCanvas();
         StoryTextHandler.invokeUpdateStoryDisplay("\nYou died... but it is not the end.\n", TextEffect.Typewriter);

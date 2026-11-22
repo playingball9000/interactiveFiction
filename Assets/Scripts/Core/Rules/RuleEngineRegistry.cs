@@ -39,11 +39,12 @@ public static class RuleEngineRegistry
                     TmpTextTagger.Color(@"As you leave, the woman calls after you, ""Hey! That's my book!""", UiConstants.TEXT_COLOR_NPC_TEXT),
                     TextEffect.Typewriter);
             }));
+
         engine.AddRule(Rule.Create("First time in room with Mary")
         .WhenAll(
             FactExists(Concept, OnMove),
             FactExists(InRoomNpc, NpcCode.Mary_Hearth),
-            FactNotExists(RoomVisited, LocationCode.AirshipCabin_r)
+            FactNotExists(RoomVisited, LocationCode.LivingRoom_r)
         )
         .Do(() =>
         {
@@ -55,7 +56,7 @@ public static class RuleEngineRegistry
             FactExists(Concept, OnExamine),
             FactExists(ActionTargetExaminable, "railing"),
             FactIsFalse(ExaminableExamined),
-            FactExists(CurrentLocation, LocationCode.AirshipDeck_r)
+            FactExists(CurrentLocation, LocationCode.LivingRoom_r)
 
         )
         .Do(() =>
@@ -63,9 +64,9 @@ public static class RuleEngineRegistry
             StoryTextHandler.invokeUpdateStoryDisplay("Whoa! Don't fall over!", TextEffect.Incidental);
         }));
 
-        engine.AddRule(Rule.Create("3 Turns airship deck")
+        engine.AddRule(Rule.Create("3 Turns living room")
         .WhenAll(
-            FactExists(CurrentLocation, LocationCode.AirshipDeck_r),
+            FactExists(CurrentLocation, LocationCode.LivingRoom_r),
             FactExists(TurnsInCurrentRoom, 3)
         )
         .Do(() =>

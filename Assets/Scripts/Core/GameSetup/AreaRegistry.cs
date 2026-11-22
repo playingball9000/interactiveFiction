@@ -11,13 +11,6 @@ public static class AreaRegistry
         if (initialized) return;
         initialized = true;
 
-        var abyss = new Area("Abyss", LocationCode.Abyss_a);
-        abyss.AddCard(CardRegistry.GetCard(CardCode.card1));
-        abyss.AddCard(CardRegistry.GetCard(CardCode.card2));
-        abyss.AddCard(CardRegistry.GetCard(CardCode.card3));
-        abyss.AddCard(CardRegistry.GetCard(CardCode.card4));
-
-        areas[abyss.internalCode] = abyss;
     }
 
     public static Area GetArea(LocationCode internalCode) => areas[internalCode];
