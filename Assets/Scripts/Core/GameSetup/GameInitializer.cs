@@ -15,35 +15,43 @@ public class GameInitializer : MonoBehaviour
 
         Player player = PlayerFactory.CreateNew("", LocationCode.LivingRoom_r);
 
-        ComplexNPC npcMary = new MaryHearth
+        ComplexNPC npcJosie = new Josie
         {
         };
 
-        // RoomRegistry.GetRoom(LocationCode.AirshipCabin_r).AddNPC(npcMary);
+        RoomRegistry.GetRoom(LocationCode.LivingRoom_r).AddNPC(npcJosie);
 
-        IItem itemBottle = ItemFactory.CreateItem(
-            "bottle",
-            "metal",
-            "A dented metal container, still cool to the touch. It's about three-quarters full of water."
+        IItem itemVibratingMouse = ItemFactory.CreateTickleItem(
+            "mouse",
+            "felt",
+            "Your beloved vibrating mouse. Many a night has been spent with it. It's a little worn, but still works like a charm."
             );
-        IItem itemBar = ItemFactory.CreateItem(
-            "bar",
-            "chocolate",
-            "The label boasts a 'Rich, Decadent' experience. The ingredient list suggests otherwise."
-        );
 
-        ContainerBase bag = new()
-        {
-            contents = new List<IItem>() { itemBottle, itemBar },
-            internalCode = "bag",
-            description = "Your trusty bag, never leave home without it.",
-            adjective = "duffel",
-            isGettable = true,
-            isOpen = false,
-            pickUpNarration = "You hoist your trusty bag.",
-            displayName = "bag"
-        };
+        IItem itemCarKeys = ItemFactory.CreateItem(
+            "keys",
+            "metal",
+            "A heavy ring of keys on a faded blue lanyard, with a plastic pineapple dangling off the end."
+            );
 
+        IItem itemHairtie = ItemFactory.CreateItem(
+            "hairtie",
+            "elastic",
+            "A black elastic hairtie, stretched out of shape and still holding a few of Josie's hairs. It's springy, easy to snag a claw in, and small enough to carry in your mouth."
+            );
+
+        // ContainerBase bag = new()
+        // {
+        //     contents = new List<IItem>() { },
+        //     internalCode = "bag",
+        //     description = "Your trusty bag, never leave home without it.",
+        //     adjective = "duffel",
+        //     isGettable = true,
+        //     isOpen = false,
+        //     pickUpNarration = "You hoist your trusty bag.",
+        //     displayName = "bag"
+        // };
+
+        NPCRegistry.Register(npcJosie);
 
         RoomBuilder.FinalizeRooms();
 

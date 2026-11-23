@@ -2,5 +2,6 @@ public enum NpcCode
 {
     None,
     Mary_Hearth,
-    Grace
+    Grace,
+    Josie
 }

@@ -5,8 +5,8 @@ public class TickleAction : IPlayerAction
 {
     private static string actionVerb = "tickle";
     public string tooManyMessage { get; private set; } = $"Try the following: {actionVerb} [target] [body part]";
-    public int minInputCount { get; private set; } = 2;
-    public int maxInputCount { get; private set; } = 4;
+    public int minInputCount { get; private set; } = 3;
+    public int maxInputCount { get; private set; } = 3;
     PlayerAction IPlayerAction.playerActionCode { get; } = PlayerAction.Tickle;
     /*
     Really, the full pattern is [adj?] [noun] [part] [adj?] [noun]

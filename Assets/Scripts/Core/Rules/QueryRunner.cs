@@ -68,6 +68,20 @@ public static class QueryRunner
         RuleEngineRegistry.Get(RuleConstants.RULE_ENGINE_GENERAL).Execute(facts);
     }
 
+    public static void RunMeowFacts()
+    {
+        List<Fact> facts = new()
+        {
+            new Fact { key = RuleKey.Concept, value = RuleConcept.OnMeow },
+        };
+
+        facts.AddRange(PlayerContext.Get.GetPlayerFacts());
+        facts.AddRange(PlayerContext.Get.currentRoom.GetRoomFacts());
+
+        Log.LogList(facts);
+        RuleEngineRegistry.Get(RuleConstants.RULE_ENGINE_GENERAL).Execute(facts);
+    }
+
     // public static void RunGiveFacts()
     // {
     //     List<Fact> facts = new()

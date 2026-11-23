@@ -6,6 +6,7 @@ public class ActionRegistry
     public static readonly Dictionary<PlayerAction, IPlayerAction> ActionsDict = new[]
     {
         CreateAction<LookAction>(),
+        CreateAction<MeowAction>(),
         CreateAction<TalkAction>(),
         CreateAction<ExamineAction>(),
         CreateAction<GetAction>(),

@@ -10,6 +10,7 @@ public enum RuleConcept
     OnGive,
     OnMove,
     OnExamine,
+    OnMeow,
     OnCardComplete
 }
 

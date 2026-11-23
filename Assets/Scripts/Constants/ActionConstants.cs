@@ -1,6 +1,7 @@
 public enum PlayerAction
 {
     Look,
+    Meow,
     Wait,
     Examine,
     Talk,

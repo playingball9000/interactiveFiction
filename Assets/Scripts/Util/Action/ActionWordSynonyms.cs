@@ -79,6 +79,10 @@ public class ActionWordSynonyms
         { "place",  PlayerAction.Put },
 
         { "look", PlayerAction.Look },
+        { "meow", PlayerAction.Meow },
+        { "mew", PlayerAction.Meow },
+        { "miaow", PlayerAction.Meow },
+        { "pur", PlayerAction.Meow },
         { "l", PlayerAction.Look },
 
         { "examine", PlayerAction.Examine },

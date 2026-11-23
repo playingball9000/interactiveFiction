@@ -7,10 +7,6 @@ public static class DialogueBuilder
 
         switch (dialogueFile)
         {
-            case "womanDialogue":
-                return BuildWomanDialogue();
-            case "maryDialogue":
-                return MaryDialogue1();
             default:
                 break;
         }

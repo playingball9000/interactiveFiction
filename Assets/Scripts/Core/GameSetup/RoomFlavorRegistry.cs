@@ -11,6 +11,15 @@ public static class RoomIncidentRegistry
         roomIncidentDict.Add(code, flavor);
     }
 
+    public static string GetFlavorTextVariants(string code)
+    {
+        var variants = roomIncidentDict[code]?.Split('\n', '\r')
+            .Where(s => s.Trim().Length > 0)
+            .Select(s => s.Trim())
+            .ToList() ?? new List<string>();
+        return variants[UnityEngine.Random.Range(0, variants.Count)];
+    }
+
     public static string GetFlavorText(string code)
     {
         return roomIncidentDict.TryGetValue(code, out var flavor) ? flavor : null;
