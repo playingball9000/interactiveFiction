@@ -65,6 +65,5 @@ public interface ITooltip
 public interface ITickleable : IExaminable
 {
     List<BodyPart> availableSpots { get; }
-    bool GetTickleReaction(string part, TickleToolBase tool = null);
 }
 

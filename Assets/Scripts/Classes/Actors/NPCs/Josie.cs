@@ -60,17 +60,9 @@ public class Josie : ComplexNPC, ITickleable
     {
         return false;
     }
-    public bool GetTickleReaction(string part)
-    {
-        return false;
-    }
     public bool GetInsultReaction()
     {
         return false;
     }
 
-    public bool GetTickleReaction(string part, TickleToolBase tool = null)
-    {
-        throw new System.NotImplementedException();
-    }
 }

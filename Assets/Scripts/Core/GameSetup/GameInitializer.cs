@@ -12,6 +12,7 @@ public class GameInitializer : MonoBehaviour
         RoomLoader.LoadRoomContextActions();
 
         RoomIncidentLoader.LoadFlavor();
+        NpcReactionLoader.LoadReactions();
 
         Player player = PlayerFactory.CreateNew("", LocationCode.LivingRoom_r);
 
@@ -37,6 +38,12 @@ public class GameInitializer : MonoBehaviour
             "hairtie",
             "elastic",
             "A black elastic hairtie, stretched out of shape and still holding a few of Josie's hairs. It's springy, easy to snag a claw in, and small enough to carry in your mouth."
+            );
+
+        IItem itemPlant = ItemFactory.CreateItem(
+            "plant",
+            "spider",
+            "A spider plant in a terracotta pot, perched right on the edge of the high shelf with its fronds trailing over the side. Its overconfidence is an affront to you."
             );
 
         // ContainerBase bag = new()

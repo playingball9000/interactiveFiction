@@ -2,7 +2,7 @@
   "rooms": [
     {
       "displayName": "Living Room",
-      "description": "The center of the living space, and therefore the center of your jurisdiction. A desk crowds the window, a sofa bed squats against one wall. A spider plant dangles sits on a high shelf, and your cat tree stands in the opposite corner, unbothered. Doorways lead west to the bedroom and east to the bathroom.",
+      "description": "The center of the living space, and therefore the center of your jurisdiction. A sofa bed squats against one wall, facing a TV on a low stand, with a coffee table standing in between. A spider plant sits on a high shelf, and your cat tree stands in the opposite corner along with your other belongings.",
       "internalCode": "LivingRoom_r",
       "exits": [
         {
@@ -44,14 +44,8 @@
           "aliases": ["sunlight", "sun", "patch", "sunshine"]
         },
         {
-          "displayName": "flat",
-          "description": "A small, third-floor flat. Your human’s name is on the lease, but the territory is yours. Josie is a visitor, and you are keeping her.",
-          "adjective": "small",
-          "aliases": ["apartment", "home", "house", "place"]
-        },
-        {
           "displayName": "tree",
-          "description": "Your cat tree, parapet, and outpost: a carpeted tower with three platforms, a sisal-wrapped trunk, and a small hammock near the top. It has an excellent view of the whole room. Josie has occasionally placed you on the top platform for ‘a time out.’ You stayed there, but not because she told you to.",
+          "description": "Your cat tree, parapet, and outpost: a carpeted tower with three platforms, a sisal-wrapped trunk, and a small hammock near the top. It has an excellent view of the whole room. Josie has occasionally placed you on the top platform for ‘a time out.’ You stayed there, but never because she told you to.",
           "adjective": "cat",
           "aliases": [
             "cat tree",
@@ -69,32 +63,77 @@
           "aliases": ["scratching post", "sisal", "stump", "scratcher"]
         },
         {
+          "displayName": "belongings",
+          "description": "Your cat bed and water fountain. Staples of your life.",
+          "aliases": ["stuff", "things", "personal items"]
+        },
+        {
           "displayName": "cat bed",
-          "description": "A plush grey cat bed. Josie repeatedly mentions 'how expensive' it was. You would sooner sleep in a carboard box. You have, repeatedly.",
-          "aliases": ["pet bed", "plush bed", "basket", "bolster"]
+          "description": "A plush grey cat bed. Josie repeatedly mentions 'how expensive' it was. You would sooner sleep in a cardboard box. You have, repeatedly.",
+          "aliases": ["pet bed", "plush bed"]
         },
         {
           "displayName": "fountain",
-          "description": "A ceramic cat fountain that burbles quietly in the corner, a tiny waterfall provided for your convenience. You prefer the tap in the bathroom, which is colder, drippier, and technically forbidden.",
-          "adjective": "ceramic",
+          "description": "Your everlasting fount of water. You prefer the tap in the bathroom, which is colder, drippier, and off limits.",
+          "adjective": "ceramic, water, drinking",
           "aliases": [
             "cat fountain",
             "water fountain",
             "drinking fountain",
-            "waterfall",
-            "burble"
+            "waterfall"
           ]
+        },
+        {
+          "displayName": "TV",
+          "description": "A television, currently off. The reflective screen holds a small, handsome cat and a dim view of the room behind him. When it's on, it shows humans being loud at each other, which you tolerate.",
+          "adjective": "black",
+          "aliases": ["television", "telly", "screen", "set", "reflection"]
+        },
+        {
+          "displayName": "stand",
+          "description": "A low cabinet of laminated wood with two open cubbies full of junk that doesn't conern you, and a detestable machine that blinks green at you in a way you find insolent. Josie seems to think it is important, so you haven't disposed of it. Yet.",
+          "adjective": "low",
+          "aliases": [
+            "tv stand",
+            "cabinet",
+            "unit",
+            "cubby",
+            "cubbies",
+            "console"
+          ]
+        },
+        {
+          "displayName": "coffee table",
+          "description": "A low wooden coffee table. Josie's laptop and mugs tend to end up here.",
+          "adjective": "wooden",
+          "aliases": ["table", "coffee", "tabletop", "surface", "legs"]
+        },
+        {
+          "displayName": "cords",
+          "description": "A nest of black cords behind the TV stand, tangled with the confidence of something that has never been untangled. A few of them are warm and tempting.",
+          "adjective": "black",
+          "aliases": ["wires", "cord", "wire", "tangle", "plugs", "behind"]
+        },
+        {
+          "displayName": "shelf",
+          "description": "A high wooden shelf on iron brackets, holding a spider plant. Whoever mounted it assumed a cat couldn't reach it. Whoever mounted it was wrong, or soon will be.",
+          "adjective": "high",
+          "aliases": ["high shelf", "bracket", "brackets"]
         }
       ]
     },
     {
       "displayName": "Bedroom",
-      "description": "Your human’s room, currently colonized by Josie. A wide bed with a dark gap underneath takes up most of the space, with a wardrobe in one corner and a bedside table across from it. The whole room is warm, quiet, and a little out of place. A doorway leads back east to the living room.",
+      "description": "Your human’s room. A wide bed with a dark gap underneath takes up most of the space, and a nightstand next to it. The whole room is warm, quiet.",
       "internalCode": "Bedroom_r",
       "exits": [
         {
           "direction": "E",
           "leadsTo": "LivingRoom_r"
+        },
+        {
+          "direction": "Enter",
+          "leadsTo": "BedroomGap_r"
         }
       ],
       "roomScenery": [
@@ -102,36 +141,56 @@
           "displayName": "window",
           "description": "A narrow window over the street, with a sill that holds exactly one hour of afternoon sun. Across the way, a line of washing flaps from a balcony. You consider it unfinished prey.",
           "adjective": "narrow",
-          "aliases": ["glass", "sill", "street", "balcony", "washing"]
+          "aliases": ["glass", "sill", "street", "balcony"]
         },
         {
           "displayName": "floor",
-          "description": "Dark boards under a faded woven rug that has seen things. A path of lighter wood runs from the door to the bed, where feet have worn it down.",
+          "description": "Dark boards under a faded woven rug that has seen things.",
           "adjective": "dark",
           "aliases": ["floorboards", "boards", "rug", "carpet", "ground"]
         },
         {
           "displayName": "walls",
-          "description": "Sage-green walls, patchy where someone did a bad touch-up job. The paint looks better from a distance, which is how you view most things.",
+          "description": "Sage-green walls, patchy where someone did a bad touch-up job.",
           "adjective": "sage-green",
           "aliases": ["wall", "paint", "wallpaper"]
         },
         {
-          "displayName": "mark",
-          "description": "A pencil line on the doorframe at about cat height, labeled in your human’s handwriting: “ASSESSED. UNIMPRESSED.” You didn’t consent to this survey.",
-          "adjective": "pencil",
-          "aliases": ["pencil", "doorframe", "line", "handwriting", "label"]
+          "displayName": "nightstand",
+          "description": "A small wooden bedside table with a single drawer and a slightly wobbly leg. A set of photos are on it.",
+          "adjective": "wooden",
+          "aliases": ["bedside table", "night table", "stand"]
         },
         {
           "displayName": "photos",
-          "description": "A cluster of framed photos on the wall: your human at a lake, your human with her mom, your human holding you at an angle you remember resenting.",
+          "description": "A cluster of framed photos: your human at a lake, your human with her mom, your human holding you at an angle you remember resenting.",
           "adjective": "framed",
-          "aliases": ["pictures", "photographs", "photo", "picture", "frames"]
+          "aliases": ["pictures", "photographs", "photo", "picture"]
         },
         {
-          "displayName": "fur",
-          "description": "Your fur, everywhere: on the duvet, the rug, Josie’s jeans. You consider it a signature.",
-          "aliases": ["hair", "fluff", "cat hair", "fuzz"]
+          "displayName": "bed",
+          "description": "A wide, solid bed, far too large for one person and exactly large enough for one cat and her guest. The frame sits just high enough off the floor to leave a dark gap underneath. A comfy duvet and set of pillows rest on top.",
+          "adjective": "wide",
+          "aliases": ["mattress", "frame", "headboard"]
+        },
+        {
+          "displayName": "duvet",
+          "description": "A thick duvet in faded blue, pulled tight and tucked in. There is always a trace of your fur somewhere on it. A warm cat-shaped hollow sits in the middle. The rest of it is Josie's, on loan.",
+          "adjective": "faded blue",
+          "aliases": [
+            "comforter",
+            "blanket",
+            "blankets",
+            "covers",
+            "quilt",
+            "duvet"
+          ]
+        },
+        {
+          "displayName": "pillows",
+          "description": "Two pillows, one flattened by Josie's head and one plumped and untouched. They are the softest objects in the flat, and you have thoughts about what you'd like to do to them with your claws.",
+          "adjective": "plump",
+          "aliases": ["pillow", "pillowcase", "pillowcases"]
         },
         {
           "displayName": "dent",
@@ -146,18 +205,24 @@
           "aliases": ["scratch", "claw marks", "gouges", "grooves"]
         },
         {
-          "displayName": "shelf",
-          "description": "A narrow shelf bolted high on the wall by the window, installed by your human so you could supervise the street. It is also the perfect height for supervising whoever is sleeping in the bed. You take both duties seriously.",
-          "adjective": "wall-mounted",
-          "aliases": ["perch", "wall shelf", "high shelf", "board"]
-        },
-        {
           "displayName": "calendar",
           "description": "A wall calendar of cats in tiny hats, still turned to last month. Josie hasn’t flipped it. The cats seem unimpressed by this, and by her.",
           "adjective": "cat",
           "aliases": ["cats", "hats", "month", "page", "pages"]
         }
       ]
+    },
+    {
+      "displayName": "Bed Gap",
+      "description": "A crawl space. Dark and dusty. Rarely gets cleaned.",
+      "internalCode": "BedroomGap_r",
+      "exits": [
+        {
+          "direction": "Enter",
+          "leadsTo": "Bedroom_r"
+        }
+      ],
+      "roomScenery": []
     },
     {
       "displayName": "Bathroom",
@@ -218,11 +283,6 @@
           "description": "A bare bulb in a frosted fitting that hums at a pitch only you can hear. You have opinions about it. They are not positive.",
           "adjective": "humming",
           "aliases": ["lamp", "fitting", "hum", "light"]
-        },
-        {
-          "displayName": "echo",
-          "description": "Every sound in here comes back doubled. Your own meow returns half a second later, sounding smug.",
-          "aliases": ["echoes", "acoustics", "sound"]
         },
         {
           "displayName": "box",

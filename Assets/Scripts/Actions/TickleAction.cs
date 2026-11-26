@@ -4,7 +4,7 @@ using System.Linq;
 public class TickleAction : IPlayerAction
 {
     private static string actionVerb = "tickle";
-    public string tooManyMessage { get; private set; } = $"Try the following: {actionVerb} [target] [body part]";
+    public string tooManyMessage { get; private set; } = $"Try the following: {actionVerb} [target] [body part] OR {actionVerb} [target] [body part] [tool]";
     public int minInputCount { get; private set; } = 3;
     public int maxInputCount { get; private set; } = 3;
     PlayerAction IPlayerAction.playerActionCode { get; } = PlayerAction.Tickle;
@@ -25,9 +25,6 @@ public class TickleAction : IPlayerAction
 
         // assuming part is in 2nd spot
         string bodyPart = mainClause[1];
-
-
-
 
         ActionUtil.MatchZeroOneAndMany(
             npcMatch,
@@ -51,7 +48,8 @@ public class TickleAction : IPlayerAction
                                 () => StoryTextHandler.invokeUpdateStoryDisplay($"You can't {actionVerb} with that object"),
                                 item =>
                                 {
-                                    bool reaction = npc.GetTickleReaction(bodyPart, item);
+                                    // bool reaction = npc.GetTickleReaction(bodyPart, item);
+                                    QueryRunner.RunTickleFacts(npc as ComplexNPC, part, item);
 
                                 },
                                 items => StoryTextHandler.invokeUpdateStoryDisplay(
@@ -59,16 +57,17 @@ public class TickleAction : IPlayerAction
                             );
 
                         }
-                        bool reaction = npc.GetTickleReaction(bodyPart);
-
+                        // bool reaction = npc.GetTickleReaction(bodyPart);
+                        QueryRunner.RunTickleFacts(npc as ComplexNPC, part);
                     }
                     else
                     {
-                        StoryTextHandler.invokeUpdateStoryDisplay($"You can't tickle {npc.GetDisplayName()} on that spot.");
+                        StoryTextHandler.invokeUpdateStoryDisplay($"You can't tickle {npc.GetDisplayName()} on that spot. Try {StringUtil.CreateOrSeparatedString(npc.availableSpots.Select(p => p.ToString().ToLower()))}");
                     }
                 }
                 else
                 {
+                    StoryTextHandler.invokeUpdateStoryDisplay($"You can't tickle {npc.GetDisplayName()} on that spot. Try {StringUtil.CreateOrSeparatedString(npc.availableSpots.Select(p => p.ToString().ToLower()))}");
                     // Probably want to check if it's a tool in which case, can process
                 }
 

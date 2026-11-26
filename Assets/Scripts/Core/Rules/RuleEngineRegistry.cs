@@ -88,13 +88,14 @@ public static class RuleEngineRegistry
         )
         .Do(() =>
         {
-            StoryTextHandler.invokeUpdateStoryDisplay(RoomIncidentRegistry.GetFlavorTextVariants("josieMeow"));
+            StoryTextHandler.invokeUpdateStoryDisplay(RoomIncidentRegistry.GetFlavorTextVariant("josieMeow"));
         }));
 
         generalRuleEngine.AddRule(Rule.Create("Meow without Josie")
         .WhenAll(
             FactExists(Concept, OnMeow),
-            FactNotExists(InRoomNpc, NpcCode.Josie)
+            FactNotExists(InRoomNpc, NpcCode.Josie),
+            FactIsFalse(CurrentLocationIsSubLocation)
         )
         .Do(() =>
         {
@@ -104,8 +105,31 @@ public static class RuleEngineRegistry
 
             StoryTextHandler.invokeUpdateStoryDisplay("You let out a majestic cry. A few moments later, you hear the soft pitter patter of bare feet.");
 
-            StoryTextHandler.invokeUpdateStoryDisplay(RoomIncidentRegistry.GetFlavorTextVariants("josieMeowRoom"));
+            StoryTextHandler.invokeUpdateStoryDisplay(RoomIncidentRegistry.GetFlavorTextVariant("josieMeowRoom"));
 
+        }));
+
+        generalRuleEngine.AddRule(Rule.Create("Meow in sub")
+        .WhenAll(
+            FactExists(Concept, OnMeow),
+            FactIsTrue(CurrentLocationIsSubLocation)
+        )
+        .Do(() =>
+        {
+            StoryTextHandler.invokeUpdateStoryDisplay("You let out a majestic cry.");
+        }));
+
+        generalRuleEngine.AddRule(Rule.Create("Josie tk")
+        .WhenAll(
+            FactExists(Concept, OnTickle),
+            FactExists(ActionTargetNpc, NpcCode.Josie),
+            FactExists(ActionTargetTicklePart, BodyPart.Feet)
+        )
+        .Do(() =>
+        {
+            Log.LogList(NpcReactionRegistry.GetAllFlavorText());
+            StoryTextHandler.invokeUpdateStoryDisplay(
+                NpcReactionRegistry.GetFlavorTextVariant("josie_free_feet"));
         }));
 
         generalRuleEngine.AddRule(Rule.Create("Player moves from Room to Room")

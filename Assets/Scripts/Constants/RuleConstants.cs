@@ -11,6 +11,7 @@ public enum RuleConcept
     OnMove,
     OnExamine,
     OnMeow,
+    OnTickle,
     OnCardComplete
 }
 
@@ -19,6 +20,7 @@ public enum RuleKey
 {
     Concept,
     CurrentLocation,
+    CurrentLocationIsSubLocation,
     CurrentRoom,
     CurrentArea,
     PlayerEquipment,
@@ -38,6 +40,9 @@ public enum RuleKey
     ActionMovedFromLocation,
     ActionPlayerMovedToArea,
     ActionPlayerMovedToRoom,
+
+    ActionTargetTicklePart,
+    ActionTickleTool,
 
     TurnsInCurrentRoom
 }

@@ -11,7 +11,7 @@ public static class RoomIncidentRegistry
         roomIncidentDict.Add(code, flavor);
     }
 
-    public static string GetFlavorTextVariants(string code)
+    public static string GetFlavorTextVariant(string code)
     {
         var variants = roomIncidentDict[code]?.Split('\n', '\r')
             .Where(s => s.Trim().Length > 0)

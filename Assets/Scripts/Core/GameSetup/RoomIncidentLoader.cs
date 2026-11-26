@@ -6,7 +6,6 @@ using YamlDotNet.Serialization.NamingConventions;
 
 public static class RoomIncidentLoader
 {
-
     private static Dictionary<string, string> storySnippets;
 
     public static void LoadFlavor()

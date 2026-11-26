@@ -21,10 +21,12 @@ public class TalkAction : IPlayerAction
             {
                 if (npc is ComplexNPC complexNPC)
                 {
-                    StoryTextHandler.invokeUpdateStoryDisplay("You strike up a conversation...");
-                    DialogueParser.invokeStartDialogue(complexNPC);
+                    // StoryTextHandler.invokeUpdateStoryDisplay("You strike up a conversation...");
+                    // DialogueParser.invokeStartDialogue(complexNPC);
+                    QueryRunner.RunMeowFacts();
+
                 }
-                EventManager.Raise(GameEvent.ActionPerformed);
+                // EventManager.Raise(GameEvent.ActionPerformed);
             },
             npcs => StoryTextHandler.invokeUpdateStoryDisplay(
                 "Are you trying to talk to " + StringUtil.CreateOrSeparatedString(npcs.Select(npc => npc.GetDisplayName())))
