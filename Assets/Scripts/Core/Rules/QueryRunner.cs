@@ -12,7 +12,7 @@ public static class QueryRunner
         if (movedFrom is Room room)
             facts.AddRange(room.GetRoomFacts());
 
-        Execute(facts);
+        Execute(RuleConstants.RULE_ENGINE_GENERAL, facts);
     }
 
     public static void RunPostMoveFacts(ILocation movedTo)
@@ -30,7 +30,7 @@ public static class QueryRunner
             facts.Add(Fact.Create(RuleKey.ActionPlayerMovedToArea, true));
         }
 
-        Execute(facts);
+        Execute(RuleConstants.RULE_ENGINE_GENERAL, facts);
     }
 
     public static void RunPostExamineFacts(IExaminable examined)
@@ -43,7 +43,7 @@ public static class QueryRunner
             facts.Add(Fact.Create(RuleKey.ExaminableExamined, examined.examined));
         }
 
-        Execute(facts);
+        Execute(RuleConstants.RULE_ENGINE_GENERAL, facts);
     }
 
     public static void RunMeowFacts()
@@ -55,12 +55,21 @@ public static class QueryRunner
         {
             facts.Add(Fact.Create(RuleKey.CurrentLocationIsSubLocation, true));
         }
-        else
-        {
-            facts.Add(Fact.Create(RuleKey.CurrentLocationIsSubLocation, false));
-        }
 
-        Execute(facts);
+        facts.AddRange(NPCRegistry.GetNPC(NpcCode.Josie).GetNpcFacts());
+
+        Execute(RuleConstants.RULE_ENGINE_GENERAL, facts);
+    }
+
+    public static void RunPawFacts(IItem pawTarget)
+    {
+        var facts = GetBaseFacts(RuleConcept.OnPaw);
+        facts.AddRange(PlayerContext.Get.currentRoom.GetRoomFacts());
+        facts.Add(Fact.Create(RuleKey.ActionTargetItem, pawTarget.internalCode));
+
+        facts.AddRange(NPCRegistry.GetNPC(NpcCode.Josie).GetNpcFacts());
+
+        Execute(RuleConstants.RULE_ENGINE_GENERAL, facts);
     }
 
     public static void RunTickleFacts(ComplexNPC tickled, BodyPart bodyPart, TickleToolBase tickleTool = null)
@@ -75,7 +84,25 @@ public static class QueryRunner
             facts.Add(Fact.Create(RuleKey.ActionTickleTool, tickleTool.internalCode));
         }
 
-        Execute(facts);
+        facts.AddRange(NPCRegistry.GetNPC(NpcCode.Josie).GetNpcFacts());
+
+        Execute(RuleConstants.RULE_ENGINE_GENERAL, facts);
+    }
+
+    public static void RunGlobalFacts()
+    {
+        var facts = new List<Fact> { };
+        facts.AddRange(PlayerContext.Get.GetPlayerFacts());
+        facts.AddRange(PlayerContext.Get.currentRoom.GetRoomFacts());
+
+        if (PlayerContext.Get.currentRoom.internalCode == LocationCode.BedroomGap_r)
+        {
+            facts.Add(Fact.Create(RuleKey.CurrentLocationIsSubLocation, true));
+        }
+
+        facts.AddRange(NPCRegistry.GetNPC(NpcCode.Josie).GetNpcFacts());
+
+        Execute(RuleConstants.RULE_ENGINE_GLOBAL, facts);
     }
 
     public static void RunCardCompleteFacts(List<Card> completedCards, List<Card> lockedCards)
@@ -95,9 +122,10 @@ public static class QueryRunner
         return facts;
     }
 
-    private static void Execute(List<Fact> facts)
+    private static void Execute(string ruleEngine, List<Fact> facts)
     {
+        Log.Debug($"Executing rules for {ruleEngine} with facts:");
         Log.LogList(facts);
-        RuleEngineRegistry.Get(RuleConstants.RULE_ENGINE_GENERAL).Execute(facts);
+        RuleEngineRegistry.Get(ruleEngine).Execute(facts);
     }
 }

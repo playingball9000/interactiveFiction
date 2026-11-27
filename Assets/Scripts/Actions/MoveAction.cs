@@ -42,6 +42,7 @@ public class MoveAction : IPlayerAction
                 {
                     StoryTextHandler.invokeUpdateStoryDisplay(exit.getNotAccessibleReason());
                 }
+                EventManager.Raise(GameEvent.ActionPerformed);
             },
             exits => StoryTextHandler.invokeUpdateStoryDisplay(
                 "Are you trying to go to " + StringUtil.CreateOrSeparatedString(exits.Select(item => item.targetDestination.displayName)))

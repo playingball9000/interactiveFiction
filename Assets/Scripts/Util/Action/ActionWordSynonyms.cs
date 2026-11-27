@@ -82,7 +82,13 @@ public class ActionWordSynonyms
         { "meow", PlayerAction.Meow },
         { "mew", PlayerAction.Meow },
         { "miaow", PlayerAction.Meow },
-        { "pur", PlayerAction.Meow },
+        { "purr", PlayerAction.Meow },
+
+        { "paw", PlayerAction.Paw },
+        { "scratch", PlayerAction.Paw },
+        { "claw", PlayerAction.Paw },
+        { "push", PlayerAction.Paw },
+
         { "l", PlayerAction.Look },
 
         { "examine", PlayerAction.Examine },

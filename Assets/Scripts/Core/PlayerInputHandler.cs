@@ -166,8 +166,9 @@ public class PlayerInputHandler : MonoBehaviour
     public void OnActionComplete()
     {
         // Log.Debug("OnActionComplete - hit");
-        // TODO: call rule engine here, make new engine? revamp all that.
         PlayerContext.Get.playerMemory.Update(RuleKey.TurnsInCurrentRoom, 1);
+
+        QueryRunner.RunGlobalFacts();
     }
 
 }

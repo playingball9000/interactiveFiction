@@ -13,4 +13,7 @@ public static class FactExtensions
 
     public static Criterion FactNotExists(RuleKey key, object value)
         => Criterion.Create($"{key} == {value}", facts => Criterion.FactDoesNotExist(facts, key, value));
+
+    public static Criterion FactKeyNotSet(RuleKey key)
+        => Criterion.Create($"{key} is not set", facts => Criterion.FactKeyNotSet(facts, key));
 }

@@ -21,4 +21,9 @@ public class SimpleNPC : INPC
     public bool GetInsultReaction() => false;
 
     public string GetBasicDialogue() => BasicDialogue;
+
+    public string GetDisplayName()
+    {
+        return $"{displayName}";
+    }
 }

@@ -1,6 +1,7 @@
 public static class RuleConstants
 {
     public const string RULE_ENGINE_GENERAL = "rule_engine_general";
+    public const string RULE_ENGINE_GLOBAL = "rule_engine_global";
     public const string RULE_ENGINE_AREA = "rule_engine_area";
 
 }
@@ -11,6 +12,7 @@ public enum RuleConcept
     OnMove,
     OnExamine,
     OnMeow,
+    OnPaw,
     OnTickle,
     OnCardComplete
 }
@@ -25,6 +27,10 @@ public enum RuleKey
     CurrentArea,
     PlayerEquipment,
     PlayerAbilities,
+
+    NpcJosieTrapped,
+    NpcJosieTrapCode,
+
     InInventory,
     InRoomNpc,
     InRoomItem,
@@ -36,6 +42,7 @@ public enum RuleKey
 
     ActionTargetNpc,
     ActionTargetExaminable,
+    ActionTargetItem,
     ActionMovedToLocation,
     ActionMovedFromLocation,
     ActionPlayerMovedToArea,

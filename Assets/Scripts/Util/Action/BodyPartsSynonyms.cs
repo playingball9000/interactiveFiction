@@ -18,6 +18,7 @@ public class BodyPartsSynonyms
         { "belly", BodyPart.Stomach },
         { "tummy", BodyPart.Stomach },
         { "midsection", BodyPart.Stomach },
+        { "rib", BodyPart.Ribs },
         { "ribs", BodyPart.Ribs },
         { "ribcage", BodyPart.Ribs },
         { "underarm", BodyPart.Underarms },

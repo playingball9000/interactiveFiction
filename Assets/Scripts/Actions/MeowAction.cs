@@ -7,6 +7,8 @@ public class MeowAction : IPlayerAction
 
     void IPlayerAction.Execute(ActionInput actionInput)
     {
+        StoryTextHandler.invokeUpdateStoryDisplay("You let out a majestic cry.");
+
         QueryRunner.RunMeowFacts();
     }
 }

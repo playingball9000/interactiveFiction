@@ -33,10 +33,11 @@ public class TickleAction : IPlayerAction
             {
 
                 BodyPart part = BodyPartsSynonyms.Get(bodyPart);
+                // Log.Debug($"TickleAction.Execute: bodyPart={bodyPart}, part={part}");
 
                 if (part != BodyPart.Unknown)
                 {
-                    if (npc.availableSpots.Contains(part))
+                    if (npc.GetAvailableSpots().Contains(part))
                     {
 
                         if (mainClause.Count > 2)
@@ -62,12 +63,12 @@ public class TickleAction : IPlayerAction
                     }
                     else
                     {
-                        StoryTextHandler.invokeUpdateStoryDisplay($"You can't tickle {npc.GetDisplayName()} on that spot. Try {StringUtil.CreateOrSeparatedString(npc.availableSpots.Select(p => p.ToString().ToLower()))}");
+                        StoryTextHandler.invokeUpdateStoryDisplay($"You can't tickle {npc.GetDisplayName()} on that spot. Try {StringUtil.CreateOrSeparatedString(npc.GetAvailableSpots().Select(p => p.ToString().ToLower()))}");
                     }
                 }
                 else
                 {
-                    StoryTextHandler.invokeUpdateStoryDisplay($"You can't tickle {npc.GetDisplayName()} on that spot. Try {StringUtil.CreateOrSeparatedString(npc.availableSpots.Select(p => p.ToString().ToLower()))}");
+                    StoryTextHandler.invokeUpdateStoryDisplay($"You can't tickle {npc.GetDisplayName()} on that spot. Try {StringUtil.CreateOrSeparatedString(npc.GetAvailableSpots().Select(p => p.ToString().ToLower()))}");
                     // Probably want to check if it's a tool in which case, can process
                 }
 

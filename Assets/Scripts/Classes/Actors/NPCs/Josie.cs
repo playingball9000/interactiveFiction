@@ -1,6 +1,8 @@
 using System.Collections.Generic;
 using System.Linq;
 
+
+
 [System.Serializable]
 public class Josie : ComplexNPC, ITickleable
 {
@@ -15,7 +17,9 @@ public class Josie : ComplexNPC, ITickleable
 
     public Memory memory { get; set; } = new();
     public List<IExaminable> examinables { get; set; } = new();
-    public List<BodyPart> availableSpots { get; set; } = new() { BodyPart.Feet, BodyPart.Thighs, BodyPart.Knees };
+    public List<BodyPart> availableSpots { get; set; } = new() { BodyPart.Feet, BodyPart.Stomach, BodyPart.Underarms, BodyPart.Knees };
+
+    public TrapData trap { get; set; } = null; // null = not trapped
 
     public Josie()
     {
@@ -54,8 +58,33 @@ public class Josie : ComplexNPC, ITickleable
             fullDescription = fullDescription + $"{displayName} is wearing {clothingListString}";
         }
 
-        return fullDescription;
+        return trap != null ? trap.description : fullDescription;
     }
+
+    public string GetDisplayName()
+    {
+        return trap != null ? $"{displayName} ({trap.displayTag})" : $"{displayName}";
+    }
+
+    public List<Fact> GetNpcFacts()
+    {
+        List<Fact> npcFacts = new()
+        {
+            Fact.Create(RuleKey.NpcJosieTrapped, trap != null)
+        };
+        if (trap != null)
+        {
+            npcFacts.Add(Fact.Create(RuleKey.NpcJosieTrapCode, trap.code));
+        }
+
+        return npcFacts;
+    }
+
+    public List<BodyPart> GetAvailableSpots()
+    {
+        return trap != null ? trap.exposedSpots : availableSpots;
+    }
+
     public bool GetGiveReaction(IItem giftedItem)
     {
         return false;

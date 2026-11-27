@@ -80,4 +80,14 @@ public class Criterion
         Fact fact = matchingFacts.FirstOrDefault(fact => fact.value.Equals(value));
         return fact != null;
     }
+
+    public static bool FactKeyNotSet(IEnumerable<Fact> facts, RuleKey key)
+    {
+        return FindFirstFact(facts, key) == null;
+    }
+
+    public static bool FactKeyIsSet(IEnumerable<Fact> facts, RuleKey key)
+    {
+        return FindFirstFact(facts, key) != null;
+    }
 }

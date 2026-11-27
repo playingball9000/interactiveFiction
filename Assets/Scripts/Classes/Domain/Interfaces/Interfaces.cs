@@ -65,5 +65,6 @@ public interface ITooltip
 public interface ITickleable : IExaminable
 {
     List<BodyPart> availableSpots { get; }
+    public List<BodyPart> GetAvailableSpots();
 }
 

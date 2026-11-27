@@ -13,6 +13,7 @@ public class GameInitializer : MonoBehaviour
 
         RoomIncidentLoader.LoadFlavor();
         NpcReactionLoader.LoadReactions();
+        RuleEngines.setupRuleEngines();
 
         Player player = PlayerFactory.CreateNew("", LocationCode.LivingRoom_r);
 
@@ -45,6 +46,10 @@ public class GameInitializer : MonoBehaviour
             "spider",
             "A spider plant in a terracotta pot, perched right on the edge of the high shelf with its fronds trailing over the side. Its overconfidence is an affront to you."
             );
+        itemPlant.isGettable = false;
+
+        RoomRegistry.GetRoom(LocationCode.LivingRoom_r).AddItem(itemPlant);
+        RoomRegistry.GetRoom(LocationCode.LivingRoom_r).AddItem(itemCarKeys);
 
         // ContainerBase bag = new()
         // {

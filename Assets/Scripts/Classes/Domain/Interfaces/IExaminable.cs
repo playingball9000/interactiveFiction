@@ -4,6 +4,8 @@ public interface IExaminable
     string adjective { get; set; }
     string description { get; set; }
     bool examined { get; set; }
+
+    string GetDescription() => description;
 }
 
 public static class ExaminableExtensions
@@ -13,10 +15,5 @@ public static class ExaminableExtensions
         return string.IsNullOrEmpty(examinable.adjective)
             ? examinable.displayName
             : examinable.adjective + " " + examinable.displayName;
-    }
-
-    public static string GetDescription(this IExaminable examinable)
-    {
-        return examinable.description;
     }
 }
