@@ -2,7 +2,7 @@
   "rooms": [
     {
       "displayName": "Living Room",
-      "description": "The center of the living space, and therefore the center of your jurisdiction. A sofa bed squats against one wall, facing a TV on a low stand, with a coffee table standing in between. A spider plant sits on a high shelf, and your cat tree stands in the opposite corner along with your other belongings.",
+      "description": "The center of the living space, and therefore the center of your jurisdiction. A sofa lays against one wall, facing a TV on a low stand, with a coffee table standing in between. A spider plant sits on a high shelf, and your cat tree stands in the opposite corner along with your other belongings.",
       "internalCode": "LivingRoom_r",
       "exits": [
         {
@@ -16,14 +16,29 @@
       ],
       "roomScenery": [
         {
+          "displayName": "sofa",
+          "description": "A lumpy charcoal sofa bed with a permanent dent in the middle cushion, which you consider yours, and an armrest clawed to a respectable fringe by your own efforts.The whole thing wears a fine coat of fur, all of it yours, and none of it going anywhere. When Josie finally gets up, it is the warmest spot in the room. You are patient, you will wait.",
+          "aliases": [
+            "sofa",
+            "couch",
+            "settee",
+            "cushion",
+            "cushions",
+            "armrest",
+            "arm",
+            "mattress",
+            "dent"
+          ]
+        },
+        {
           "displayName": "window",
-          "description": "A tall window with a wide sill and an excellent view of the street. On sunny days, you easily bask for hours. None of the outside world concerns you much, though you stand in judgment of it.",
+          "description": "A tall window with a wide sill and an excellent view of the street. On sunny days, you easily bask for hours. None of the outside world concerns you much, though you stand in judgment of it. A fat bird brazenly perches on the sill.",
           "aliases": ["glass", "sill", "windowsill", "ledge", "street"]
         },
         {
           "displayName": "pigeon",
           "description": "A fat grey pigeon on the other side of the glass. Look at its dead dumb eyes; It does not blink. In your generosity, you've decided to let it live... for now.",
-          "adjective": "fat grey",
+          "adjective": "fat",
           "aliases": ["pigeons", "bird", "birds"]
         },
         {
@@ -138,6 +153,12 @@
       ],
       "roomScenery": [
         {
+          "displayName": "gap",
+          "description": "A crawl space. One of your usual haunts. Comfortably fits a cat, but might get a human stuck.",
+          "adjective": "dark",
+          "aliases": ["underbed", "underneath", "crawlspace"]
+        },
+        {
           "displayName": "window",
           "description": "A narrow window over the street, with a sill that holds exactly one hour of afternoon sun. Across the way, a line of washing flaps from a balcony. You consider it unfinished prey.",
           "adjective": "narrow",
@@ -169,7 +190,7 @@
         },
         {
           "displayName": "bed",
-          "description": "A wide, solid bed, far too large for one person and exactly large enough for one cat and her guest. The frame sits just high enough off the floor to leave a dark gap underneath. A comfy duvet and set of pillows rest on top.",
+          "description": "A wide, solid bed, far too large for one person and exactly large enough for one cat and her guest. The frame sits just high enough off the floor to leave a dark gap underneath. You could potentially trap someone underneath if they had a good reason to be there. A comfy duvet and set of pillows rest on top.",
           "adjective": "wide",
           "aliases": ["mattress", "frame", "headboard"]
         },
@@ -214,7 +235,7 @@
     },
     {
       "displayName": "Bed Gap",
-      "description": "A crawl space. Dark and dusty. Rarely gets cleaned.",
+      "description": "A crawl space. Dark and dusty. Rarely gets cleaned. One of your usual haunts.",
       "internalCode": "BedroomGap_r",
       "exits": [
         {

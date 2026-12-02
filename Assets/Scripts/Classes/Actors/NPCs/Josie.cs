@@ -44,7 +44,7 @@ public class Josie : ComplexNPC, ITickleable
         examinables.Add(new ItemBase()
         {
             displayName = "feet",
-            description = "Josie is completely barefoot. Her soles are soft and pink, and her toes are freshly painted with a cute, glossy pastel pedicure—making her feet an obvious, completely unprotected target for your weekend schemes."
+            description = "Josie is completely barefoot. Her soles are soft and pink, and her toes are freshly painted with a cute, glossy pastel pedicure, making her feet an obvious, completely unprotected target for your weekend schemes."
         });
     }
 
@@ -76,6 +76,10 @@ public class Josie : ComplexNPC, ITickleable
         {
             npcFacts.Add(Fact.Create(RuleKey.NpcJosieTrapCode, trap.code));
         }
+
+        npcFacts.Add(Fact.Create(RuleKey.NpcJosieCurrentLocation, currentLocation));
+
+        npcFacts.AddRange(memory.GetMemoryFacts());
 
         return npcFacts;
     }

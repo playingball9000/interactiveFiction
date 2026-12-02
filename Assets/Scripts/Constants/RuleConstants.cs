@@ -28,8 +28,15 @@ public enum RuleKey
     PlayerEquipment,
     PlayerAbilities,
 
+    NpcJosieCurrentLocation,
     NpcJosieTrapped,
     NpcJosieTrapCode,
+    NpcJosieTrapCount,
+    NpcJosieMeowCount,
+
+    TrapKeysInGap,
+
+    ItemMouseSpawned,
 
     InInventory,
     InRoomNpc,

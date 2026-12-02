@@ -6,7 +6,7 @@ public class TickleAction : IPlayerAction
     private static string actionVerb = "tickle";
     public string tooManyMessage { get; private set; } = $"Try the following: {actionVerb} [target] [body part] OR {actionVerb} [target] [body part] [tool]";
     public int minInputCount { get; private set; } = 3;
-    public int maxInputCount { get; private set; } = 3;
+    public int maxInputCount { get; private set; } = 4;
     PlayerAction IPlayerAction.playerActionCode { get; } = PlayerAction.Tickle;
     /*
     Really, the full pattern is [adj?] [noun] [part] [adj?] [noun]
@@ -33,17 +33,16 @@ public class TickleAction : IPlayerAction
             {
 
                 BodyPart part = BodyPartsSynonyms.Get(bodyPart);
-                // Log.Debug($"TickleAction.Execute: bodyPart={bodyPart}, part={part}");
 
                 if (part != BodyPart.Unknown)
                 {
                     if (npc.GetAvailableSpots().Contains(part))
                     {
 
-                        if (mainClause.Count > 2)
+                        if (mainClause.Count > 2) // if there's a 3rd word, assume it's a tool and try to find it in inventory
                         {
                             List<TickleToolBase> itemMatch = ActionUtil.FindMatchingItemsInStorageFromEnd(player.inventory, mainClause).OfType<TickleToolBase>().ToList();
-
+                            Log.Debug($"Found {itemMatch.Count} items matching {StringUtil.CreateOrSeparatedString(mainClause)}");
                             ActionUtil.MatchZeroOneAndMany(
                                 itemMatch,
                                 () => StoryTextHandler.invokeUpdateStoryDisplay($"You can't {actionVerb} with that object"),
@@ -58,8 +57,10 @@ public class TickleAction : IPlayerAction
                             );
 
                         }
-                        // bool reaction = npc.GetTickleReaction(bodyPart);
-                        QueryRunner.RunTickleFacts(npc as ComplexNPC, part);
+                        else
+                        {
+                            QueryRunner.RunTickleFacts(npc as ComplexNPC, part);
+                        }
                     }
                     else
                     {

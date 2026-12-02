@@ -11,6 +11,7 @@ public class TrapData
 
 public enum TrapCode
 {
+    FREE, // Not trapped
     UNDER_BED,
     FALLING_PLANT,
     BATHROOM_SINK

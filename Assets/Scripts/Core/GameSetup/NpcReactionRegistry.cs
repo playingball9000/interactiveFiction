@@ -3,44 +3,37 @@ using System.Linq;
 
 public static class NpcReactionRegistry
 {
-    private static Dictionary<string, string> npcReactionDict = new();
+    private static Dictionary<string, List<string>> npcReactionDict = new();
 
-    public static void Register(string code, string flavor)
+    public static void Register(string code, List<string> variants)
     {
-        npcReactionDict.Add(code, flavor);
+        npcReactionDict[code] = variants;
     }
 
     public static string GetFlavorTextVariant(string code)
     {
-        var variants = npcReactionDict[code]?.Split('\n', '\r')
-            .Where(s => s.Trim().Length > 0)
-            .Select(s => s.Trim())
-            .ToList() ?? new List<string>();
-        return variants[UnityEngine.Random.Range(0, variants.Count)];
+        if (!npcReactionDict.TryGetValue(code, out var variants) || variants.Count == 0)
+            return null;
+
+        return variants[UnityEngine.Random.Range(0, variants.Count)].Trim();
     }
 
+    // First variant, if you still want a "default"
     public static string GetFlavorText(string code)
     {
-        return npcReactionDict.TryGetValue(code, out var flavor) ? flavor : null;
+        return npcReactionDict.TryGetValue(code, out var variants) && variants.Count > 0
+            ? variants[0].Trim()
+            : null;
     }
 
     public static List<string> GetAllFlavorText()
     {
-        return npcReactionDict.Values.ToList();
+        return npcReactionDict.Values.SelectMany(v => v).Select(s => s.Trim()).ToList();
     }
 
-    public static Dictionary<string, string> GetDict()
-    {
-        return npcReactionDict;
-    }
+    public static Dictionary<string, List<string>> GetDict() => npcReactionDict;
 
-    public static void Load(Dictionary<string, string> r)
-    {
-        npcReactionDict = r;
-    }
+    public static void Load(Dictionary<string, List<string>> r) => npcReactionDict = r;
 
-    public static void ClearRegistry()
-    {
-        npcReactionDict.Clear();
-    }
+    public static void ClearRegistry() => npcReactionDict.Clear();
 }

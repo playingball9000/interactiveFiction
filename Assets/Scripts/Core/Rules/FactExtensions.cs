@@ -1,4 +1,6 @@
 
+using System;
+
 public static class FactExtensions
 {
     // Using FactExists here becauase you can have the same key with different values.
@@ -16,4 +18,10 @@ public static class FactExtensions
 
     public static Criterion FactKeyNotSet(RuleKey key)
         => Criterion.Create($"{key} is not set", facts => Criterion.FactKeyNotSet(facts, key));
+
+    public static Criterion FactGreaterThan<T>(RuleKey key, T value) where T : IComparable
+    => Criterion.Create($"{key} > {value}", facts => Criterion.FactValueGreaterThan(facts, key, value));
+
+    public static Criterion FactLessThan<T>(RuleKey key, T value) where T : IComparable
+        => Criterion.Create($"{key} < {value}", facts => Criterion.FactValueLessThan(facts, key, value));
 }

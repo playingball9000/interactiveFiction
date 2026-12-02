@@ -82,6 +82,16 @@ public class Player : IActor
         inventory.contents.Remove(item);
     }
 
+    public IItem RemoveFromInventory(string itemInternalCode)
+    {
+        var item = inventory.contents.FirstOrDefault(i => i.internalCode == itemInternalCode);
+        if (item != null)
+        {
+            inventory.contents.Remove(item);
+        }
+        return item;
+    }
+
     public void RemoveFromInventory(List<IItem> itemsToRemove)
     {
         inventory.contents.RemoveAll(item => itemsToRemove.Contains(item));

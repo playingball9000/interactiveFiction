@@ -11,7 +11,7 @@ public interface IWearable : IItem
 public interface IItem : IExaminable
 {
     bool isGettable { get; set; }
-    string pickUpNarration { get; }
+    string pickUpNarration { get; set; }
     public string internalCode { get; set; }
     //TODO: probably should contain a list of aliases, but priority check 1) exact match 2) partial match 3) alias match - use IAliasable
 }

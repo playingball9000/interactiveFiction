@@ -1,3 +1,5 @@
+using System.Linq;
+
 public static class RoomExtensions
 {
 
@@ -19,6 +21,16 @@ public static class RoomExtensions
     public static void RemoveItem(this Room room, IItem item)
     {
         room.roomItems.contents.Remove(item);
+    }
+
+    public static IItem RemoveItem(this Room room, string itemCode)
+    {
+        var item = room.roomItems.contents.FirstOrDefault(i => i.internalCode == itemCode);
+        if (item != null)
+        {
+            room.roomItems.contents.Remove(item);
+        }
+        return item;
     }
 
     public static void AddItem(this Room room, IItem item)

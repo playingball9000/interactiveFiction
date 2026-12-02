@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using System.Linq;
+using Unity.VisualScripting;
 
 public static class QueryRunner
 {
@@ -102,6 +103,11 @@ public static class QueryRunner
 
         facts.AddRange(NPCRegistry.GetNPC(NpcCode.Josie).GetNpcFacts());
 
+        if (RoomRegistry.GetRoom(LocationCode.BedroomGap_r).GetRoomItems().Any(i => i.internalCode == "item_keys"))
+        {
+            facts.Add(Fact.Create(RuleKey.TrapKeysInGap, true));
+        }
+
         Execute(RuleConstants.RULE_ENGINE_GLOBAL, facts);
     }
 
@@ -124,7 +130,7 @@ public static class QueryRunner
 
     private static void Execute(string ruleEngine, List<Fact> facts)
     {
-        Log.Debug($"Executing rules for {ruleEngine} with facts:");
+        // Log.Debug($"Executing rules for {ruleEngine} with facts:");
         Log.LogList(facts);
         RuleEngineRegistry.Get(ruleEngine).Execute(facts);
     }

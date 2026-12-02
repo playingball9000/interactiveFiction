@@ -165,7 +165,6 @@ public class PlayerInputHandler : MonoBehaviour
     // Also stuff like Look and Inventory don't count.
     public void OnActionComplete()
     {
-        // Log.Debug("OnActionComplete - hit");
         PlayerContext.Get.playerMemory.Update(RuleKey.TurnsInCurrentRoom, 1);
 
         QueryRunner.RunGlobalFacts();

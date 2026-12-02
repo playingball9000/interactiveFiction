@@ -10,5 +10,7 @@ public class MeowAction : IPlayerAction
         StoryTextHandler.invokeUpdateStoryDisplay("You let out a majestic cry.");
 
         QueryRunner.RunMeowFacts();
+
+        EventManager.Raise(GameEvent.ActionPerformed);
     }
 }

@@ -127,11 +127,11 @@ MonoBehaviour:
   m_FontFeatureTable:
     m_MultipleSubstitutionRecords: []
     m_LigatureSubstitutionRecords:
-    - m_ComponentGlyphIDs: ef000000fb000000
+    - m_ComponentGlyphIDs: ef000000fb000000u
       m_LigatureGlyphID: 369
-    - m_ComponentGlyphIDs: ef0000000f010000
+    - m_ComponentGlyphIDs: ef0000000f010000u
       m_LigatureGlyphID: 370
-    - m_ComponentGlyphIDs: 5e0000001d010000ad020000
+    - m_ComponentGlyphIDs: 5e0000001d010000ad020000u
       m_LigatureGlyphID: 750
     m_GlyphPairAdjustmentRecords:
     - m_FirstAdjustmentRecord:

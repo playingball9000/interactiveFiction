@@ -1,47 +1,200 @@
-josie_free_feet: |
-  You find josie sitting down and pad beside her. She doesn't notice as you nuzzle her heels. "Ahh! Hey! That's not, hahaha, okay!" Her toes curl as she tries to tuck her feet under her, but you follow."
+josie_free_feet:
+  - |-
+    You find josie sitting down and pad beside her. She doesn't notice as you nuzzle her heels. "Ahh! Hey! That's not, hahaha, okay!" Her toes curl as she tries to tuck her feet under her, but you follow."
+  - |-
+    You bat one paw, claws sheathed, against the ball of her foot. Josie squeaks, into giggles, glasses sliding down her nose. She hugs her knees to her chest."
 
-  You bat one paw, claws sheathed, against the ball of her foot. Josie squeaks, into giggles, glasses sliding down her nose. She hugs her knees to her chest."
+josie_free_knees:
+  - |-
+    You nose at the back of her knee; your whiskers trace the sensitive hollow. Josie's leg jolts. "Eep!" She snorts, then slaps a hand over her mouth.
+  - |-
+    You flick your tail across her kneecaps. Josie squirms and giggles, her legs shaking.
 
-josie_free_knees: |
-  You nose at the back of her knee; your whiskers trace the sensitive hollow. Josie's leg jolts. "Eep!" She snorts, then slaps a hand over her mouth.
+josie_free_stomach:
+  - |-
+    You hop onto Josie's stomach and start kneading. Josie gasps, then folds in half laughing. "Oh my gosh, hahaha, get off, get off!" She wheezes.
+  - |-
+    You nudge your cold nose against her tummy where her hoodie has ridden up. Josie shrieks and clamps her arms down.
 
-  You flick your tail across her kneecaps. Josie squirms and giggles, her legs shaking.
+josie_free_underarms:
+  - |-
+    You wriggle under her arm and press your nose against her armpit. Josie clamps her elbow down, trapping you against her ribs, and dissolves into helpless giggles. "No, no, no, hehehe, not there!"
+  - |-
+    Josie lifts her arms and you paw gently at her armpit eliciting a sharp squeal. "Eeeeeeh! Kitty!"
 
-josie_free_stomach: |
-  You hop onto Josie's stomach and start kneading. Josie gasps, then folds in half laughing. "Oh my gosh, hahaha, get off, get off!" She wheezes.
+josie_free_feet_mouse:
+  - |-
+    You press the mouse against the sole of Josie's left foot. Her toes scrunch up, and she lets out a laugh before catching the mouse between her toes and pulling it out of your grasp. You pounce, but she moves her foot away just in time. You play this game for a few more moments before she flicks the mouse across the room.
 
-  You nudge your cold nose against her tummy where her hoodie has ridden up. Josie shrieks and clamps her arms down.
+josie_free_knees_mouse:
+  - |-
+    You roll the mouse across her bare knee. Josie's leg twitches, and she gives a surprised gasp. "Eep! Hehe" She grabs the mouse and sets it on the ground where it buzzes off. You give chase and snatch it.
 
-josie_free_underarms: |
-  You wriggle under her arm and press your nose against her armpit. Josie clamps her elbow down, trapping you against her ribs, and dissolves into helpless giggles. "No, no, no, hehehe, not there!"
+josie_free_stomach_mouse:
+  - |-
+    You hop onto her lap and press the mouse to the strip of bare tummy peeking out beneath her hoodie. She squeaks and folds forward. "Hahaha! That's a little ticklish, you goof!" She scoops you up and blows a raspberry into your belly fur. "Payback." You allow it.
 
-  Josie lifts her arms and you paw gently at her armpit eliciting a sharp squeal. "Eeeeeeh! Kitty!"
+josie_free_underarms_mouse:
+  - |-
+    Josie stretches and you strike! You bat the toy mouse against the soft hollow of her underarm. She squeaks cutely and tries to glare at you, but she is smiling under her glasses.
 
-josie_free_neck_mouse: |
-  Josie's first reaction: Josie is not trapped, tickled on the neck with a mouse.
+josie_plant_feet:
+  - |-
+    You circle round her feet and tap one paw against her arch, barely a touch. Her toes scrunch up tight. "Hehe, no. Nope. That's... that's nothing. I'm totally fine." Her voice has gone up an octave.
+  - |-
+    You lower your head and drag your whiskers slowly from the ball of her foot to her heel. Josie's whole body jolts, and the pot wobbles precariously. "Ahh! Hahaha, wait, wait, wait!" She rocks one foot lifting to curl against her other ankle.
+  - |-
+    You gently paw the tops of her toes, gently flicking with a quick little rhythm. Josie shrieks. "NO! Hahaha, stop, stop! Please, I'm gonna drop it!" She throws her head back, her hoodie hiked up as she laughs.
 
-  Josie's second reaction: Josie is not trapped, tickled on the neck with a mouse.
+josie_plant_knees:
+  - |-
+    You slip behind her and touch your nose to the soft hollow at the back of her knee. You hear Josie hold her breath. Then you slowly nuzzle the crook, letting your whiskers brush against her skin. Josie shivers and squeaks, "Eep! Hahaha, no, no, no!"
+  - |-
+    You weave a slow figure-eight between her legs, tail trailing across both knees. Your fur, usually a comforting feeling, is now a teasing tickle. Josie does a little dance trying to avoid your tail. It's not very successful and you are rewarded with her cute giggles.
 
-josie_trap_neck_mouse: |
-  Josie's first reaction: Josie is trapped, tickled on the neck with a mouse.
+josie_plant_ribs:
+  - |-
+    You look up. Her ribs are a good two feet over your head. You'll have to find a different way to get at them. Perhaps a tool of some sort.
 
-  Josie's second reaction: Josie is trapped, tickled on the neck with a mouse.
+josie_plant_underarms:
+  - |-
+    You look up. Her underarms are a good two and half feet over your head. You'll have to find a different way to get at them. Perhaps a tool of some sort.
 
-josie_plant_feet: |
-  You circle round her feet and tap one paw against her arch, barely a touch. Her toes scrunch up tight. "Hehe, no. Nope. That's... that's nothing. I'm totally fine." Her voice has gone up an octave.
+josie_plant_feet_mouse:
+  - |-
+    You press the buzzing toy against the sensitive sole of Josie's foot. She squeals and jerks her foot out of the way. The chase is on and you spend a few moments batting the mouse towards her unprotected feet, while she dances and dodges around it. Not super effective, but very fun.
 
-  You lower your head and drag your whiskers slowly from the ball of her foot to her heel. Josie's whole body jolts, and the pot wobbles precariously. "Ahh! Hahaha, wait, wait, wait!" She rocks one foot lifting to curl against her other ankle.
+josie_plant_knees_mouse:
+  - |-
+    You carry the mouse to the back of Josie's legs and set it against the hollow behind her left knee. It buzzes there for a moment eliciting a few giggles. She uses her free leg to push you away. How rude!
 
-  You gently paw the tops of her toes, gently flicking with a quick little rhythm. Josie shrieks. "NO! Hahaha, stop, stop! Please, I'm gonna drop it!" She throws her head back, her hoodie hiked up as she laughs.
+josie_plant_ribs_mouse:
+  - |-
+    You hop up on the shelf next to the falling plant and wiggle your haunches, eyes locked on the gap between her hoodie hem and her ribs. One sharp swat sends the mouse careening off the ledge and down her collar. It takes Josie a second to realize what's happened.
 
-josie_plant_knees: |
-  You slip behind her and touch your nose to the soft hollow at the back of her knee. You hear Josie hold her breath. Then you slowly nuzzle the crook, letting your whiskers brush against her skin. Josie shivers and squeaks, "Eep! Hahaha, no, no, no!"
+    "Huh? What the..." Her voice climbs as the buzzing toy skitters around her ribcage, circling the curve of her side. "AHHHH! Hahaha!" Her elbows jerk desperately resisting the urge to let go of the pot, her hips do a cute shimmy trying to escape the ticklish vibrations. The mouse continues to zigzag under the fabric, and Josie's whole body convulses with laughter. Her stomach sucks in, her back arches, and she hops from one foot to the other.
 
-  You weave a slow figure-eight between her legs, tail trailing across both knees. Your fur, usually a comforting feeling, is now a teasing tickle. Josie does a little dance trying to avoid your tail. It's not very successful and you are rewarded with her cute giggles.
+    "NO! NO! HAHAHA! Get it OUT! Get it out, get it out, GET IT OUT!" You watch the lump of the mouse move under her hoodie, tracing a buzzing circuit across her ribs before it falls to the ground.
 
-josie_plant_ribs: |
-  You pad up beside her and look up. Her ribs are a good two feet over your head. You'll have to find a different way to get at them. Perhaps a tool of some sort.
+josie_plant_underarms_mouse:
+  - |-
+    With her arms locked overhead, the loose cuff of her left sleeve has slid down toward her elbow, leaving a wide, dark opening at her wrist. You line up the mouse and give it a little shove. The mouse vanishes up her sleeve with a muffled bzzzzzt. You watch Josie stiffen. A beat later, the lump of the mouse buzzes down her forearm, over her elbow, and into the hollow of her underarm.
 
-josie_plant_underarms: |
-  You pad up beside her and look up. Her underarms are a good two feet over your head. You'll have to find a different way to get at them. Perhaps a tool of some sort.
+    "Oh oh! no, no, no! HAHAHAHA!" Her left arm jerks, but the pot pins her in place.
+
+    The mouse flitters in her underarm in buzzing loops. Josie's shoulder hunches up toward her ear, and a squeal bursts out of her that dissolves into wheezing laughter.
+
+    "EEEEEE! Hahaha! Stop, stop, stop! I can't, I can't... hehehe...!"
+
+    After a few more seconds of torture, the mouse slithers out of the bottom of her shirt and tumbles to the floor with a thud.
+  - |-
+    You bring your mouse toy to the shelf and consider your options. With a tap, the mouse disappears up Josie's right sleeve. She lets out a quiet moan as it whirrs along her arm. The buzzing lump skitters down to her underarm, where it gets lodged. Josie's laughter turns silent. Her mouth is wide open, her eyes squeezed shut, her shoulders shaking. When sound does comes to her lips, it is a thin, breathless wheeze turning into helpless giggles.
+
+    "Just... hehehehe... please! Hahaha!" Josie laughs, till the toy ceases buzzing an drops out of her shirt to the ground.
+
+josie_bed_feet:
+  - |-
+    You slink up close, tilt your head, and press your rough, pink, sandpapery cat tongue right against the center of her left arch.
+
+    Lick.
+
+    "Aaaah!" Josie lets out a high-pitched squeak, her toes instantly curling inward in shock. She tries to yank her leg back, but her hips are wedged tight against the low frame, giving her barely an inch of leeway.
+
+    You take that as an invitation and give her sole another firm, rasping swipe, running your tongue right over the sensitive crease beneath her toes.
+
+    "Ahahaha! No, wait! S-Stop, kitty, that tickles!" Josie shrieked, burst into frantic laughter. Her muffled giggles echo off the floorboards under the bed. She kicks her legs in protest, but the awkward angle and lack of leverage only cause her heels to beat harmlessly against the mattress edge. "Ahahaha! Not the feet! Anything but the feet hahaha! Please!"
+
+  - |-
+    You drag your tongue slowly from her right heel all the way up to the ball of her foot. Then you switch to the left. Then the right again.
+
+    "Eeeek! Hahaha! No, not that!" Josie gasps, her feet wiggling as she tries to shield one with the other.
+
+    Lick. You wedge your nose right against the base of her curling toes, flicking your tongue rapidly over the ultra-sensitive skin just beneath them.
+
+    "Ahahahaha! Kitty, stoooop! I can't hahaha!" Her laughter echoes frantically from beneath the mattress. She tries to thrash her hips side to side, making the whole bedframe creak above her, her bare feet kicking wildly and uselessly in the air.
+
+  - |-
+    You rise up on your hind legs, plant both of your soft, furry front paws directly against Josie's soles, and begin rhythmically "making biscuits" kneading her sensitive skin with alternating presses of your toe-beans.
+
+    "EEEK! Ahahaha! No, no, don't knead there!" Josie shrieks, her laughter booming inside the dark underspace of the bed.
+
+josie_bed_stomach:
+  - |-
+    Josie hears the soft rustle of movement and turns her face toward you, her eyes widening as you pad right up to her exposed midsection.
+
+    "W-Wait... kitty, what are you doing under here?" she gasps nervously. "No, no, stay away from my-"
+
+    Lick.
+
+    You press your cold nose against her warm side and drag your rough tongue right across the soft skin of her stomach.
+
+    "EEP! Ahahaha!" Josie instinctively sucks in her breath, arching her stomach up off the carpet to get away from your sandpapery tongue, which only gives you plenty of room to duck your head right underneath her navel.
+
+    Lick.
+
+    You deliver a long, rasping swipe directly around her bellybutton.
+
+    "AHAHAHA! NOOO! NOT THERE!" She bucks wildly against the low wooden slats, making the entire mattress bounce above you. Because her elbows are pinned forward in the narrow gap, she can't even bring her hands back to shield her tummy.
+
+  - |-
+    Purring like a little chainsaw, you press your head directly into her bellybutton, rubbing your whiskers vigorously back and forth across her trembling stomach while giving her sides rapid little nudges with your nose.
+
+    "AHAHAHAHA! No! Please, hahahaha!" Josie is completely helpless, howling with laughter. She sucks in her stomach to avoid your head, but you are not deterred, and you continue to rub your whiskers against her bellybutton while pressing your nose into her sides. After a few iterations of this, she slumps against the floor, panting and giggling weakly.
+
+josie_bed_ribs:
+  - |-
+    you stop just inches away and lift your long, plush tail straight into the air. With slow, deliberate precision, you flick the fluffy tip so it brushes right along the bare, delicate curve of her ribcage.
+
+    Swish... swish.
+
+    "EEK!" Josie jolts, instantly sucking in a sharp breath.
+
+    Purring smugly, you begin to flick your tail, dragging the soft, feathery fur right up and down the helpless skin, occasionally curling the very tip right into the hollow beneath her underarm.
+
+    "Ahahaha! Heeeey! Stop that!" Josie dissolves into a fresh wave of high-pitched, breathless giggles. The whisper light brush of your fur is maddening in its own right. She twists her torso frantically from side to side, her back bumping rhythmically against the wooden slats above her while her bare feet drum wildly against the bedroom carpet outside. "It's so-hahaha-it's...! I can't-hahaha-! Kitty, stoooop!"
+
+  - |-
+    With surgical precision, you press your soft, squishy toe-beans directly into the sensitive hollow right above her lowest rib.
+
+    Boop.
+
+    "EEK! Hahaha!" Josie jolts violently, her back thumping against the wooden slats above her.
+
+    Happy with that reaction, you lift your paw pressing firmly between the next two ribs. One... two... three..
+
+    "AHAHAHA! NOOO! HAHAHOHOHOHO" Josie is completely losing her mind now, thrashing her hips side to side while her bare feet kick frantically against the bedroom carpet outside. She tries desperately to pull her elbows back to shield her sides, but her arms are wedged fast in the narrow space ahead of her. "St-Stop! Hahaha! That's torture! Ahahaha!"
+
+    You reach the top of her ribcage, right beneath the sensitive hollow of her underarms. After a short pause, you make your way back down, eliciting a fresh wave of helpless squeals and giggles from Josie.
+
+josie_bed_feet_mouse:
+  - |-
+    You pick the mouse up by its scruff, press it snug against the bare, sensitive arch of her right foot, and let go.
+
+    BZZZZZZZZZZZZT!
+
+    Instantly, the toy erupts into a high-speed, frantic vibration, its internal motor buzzing wildly against the delicate skin of her sole! Every stiff nylon whisker and strand of faux fur transforms into a miniature, high-frequency tickle brush.
+
+    "KYAAAAAAA! AHAHAHA! WHAT IS THAT??!" Josie screams. Her attempts to dislodge the toy are futile. You plant both of your soft front paws right on top of the buzzing toy, holding it firmly in place against the ball of her foot while letting the motor run its course.
+
+    "STOOOOP! HAHAHA! It's too much!" Josie squeals helplessly.
+josie_bed_stomach_mouse:
+  - |-
+    You drop the mouse onto the carpet right beside Josie's bare waist and pin it against her skin with one soft paw. Next, you nudge her side with your cold wet nose.
+
+    "EEP!" She instinctively jolts and arches her lower back an inch off the carpet. In that second, you bat the toy underneath her bare stomach right below her bellybutton.
+
+    BZZZZZZZZZZZZT!
+
+    Instantly, the motorized mouse erupts into a buzzing frenzy! The space is just high enough to allow her to arch her back slightly. However, this only allows the buzzing mouse just enough room to skitter wildly in circles beneath her navel while whipping its long, feathery tail against her skin!
+
+    "AHAHAHA! NOOO! GET IT OUT, GET IT OUT!" Josie howls. Eventually, her struggling succeeds in dislodging the menacing mouse, but its now back in your paws.
+
+josie_bed_ribs_mouse:
+  - |-
+    You rear up slightly and use both of your soft front paws to press the vibrating mouse directly into the sensitive hollow of her side, trapping it snugly between your furry toe-beans and her bare ribs!
+
+    "KYAAAAAAA! AHAHAHAHA!" Josie lets out a shriek of laughter, her entire body arching like a bowstring underneath the bed! You keep her guessing by letting the toy fall away before pressing it against another rib. Each time, you are rewarded with a new shriek.
+
+    Eventually, you settle on rolling the buzzing mouse up and down her ribcage. Josie's cries are your reward.
+
+    "AHAHAHAHA! STOOOOP KIIIITTTYYYYY!"
